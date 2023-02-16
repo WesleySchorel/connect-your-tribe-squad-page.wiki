@@ -15,12 +15,12 @@ Breakdown schets:
 Tijdens de bouwfase heb ik mijn gegevens opgehaald uit de Rest API van http://whois.fdnd.nl/, vervolgens heb ik alle gegevens uit de API opgehaald uit mijn squad en deze gesorteerd op alfabetische volgorde. Je kan de gegevens per squad sorteren.
 
 Deze code zorgt er voor dat de "https://github.com/" vast geplakt wordt aan de member.gitHubHandle. Door middel van member.gitHubHandle wordt iemands github handle opgehaald. Deze heb je nodig om te linken dus door deze twee gegevens aan elkaar vast te maken werkt de <a href>.
-```html
+```js
 <a href="<%= "https://github.com/" + member.gitHubHandle %>" target="_blank">
 ```
 
 De avatar van een member wordt opgehaald uit de API. Als de avatar niet laad of als er sprake is van een error bij een avatar uit de database wordt er gekeken naar een placeh9lder image en wordt deze gebruikt. 
-```html
+```js
             <img src="<%= member.avatar %>" alt="De avatar van <%= member.name %>"
               onerror="this.onerror=null;this.src='https://i.pinimg.com/originals/85/78/bf/8578bfd439ef6ee41e103ae82b561986.png';" />
             <% }else{ %>
@@ -30,7 +30,7 @@ De avatar van een member wordt opgehaald uit de API. Als de avatar niet laad of 
 ```
 
 Haalt de github handle van een member uit de API op. Mocht een member zijn of haar githubhandle niet hebben ingevuld wordt deze vervangen met de tekst: Niet Ingesteld.
-```
+```js
                   <%= member.name %>
                 </h2>
                 <% if(member.gitHubHandle) { %>
