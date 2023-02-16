@@ -1,8 +1,8 @@
 ## Introductie
-
+Deze week zijn we begonnen met het maken van een interface op een Squadpage met veel data.
 
 ## 🔍 Analyseren
-Deze week zijn we begonnen met het maken van een interface op een Squadpage met veel data. 
+Tijdens de analysefase heb ik meerdere workshops gevolgd. De Workshop Squadpage over het ontwerpen van een interface met veel data en Workshop Filteren en Sorteren over het Filteren en Sorteren van data. 
 
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
