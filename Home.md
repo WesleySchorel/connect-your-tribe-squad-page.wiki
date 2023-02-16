@@ -44,3 +44,4 @@ Haalt de github handle van een member uit de API op. Mocht een member zijn of ha
 In de intergratie fase heb ik mijn Squadpage naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten. 
 
 ## ✅ Testen
+Tijdens de testfase heb ik mijn website getest op toegankelijkheid, getest op mijn server en getest op de server van cyclic.
