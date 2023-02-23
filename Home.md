@@ -45,3 +45,7 @@ In de intergratie fase heb ik mijn Squadpage naar Github gepusht. Via cyclic.sh 
 
 ## ✅ Testen
 Tijdens de testfase heb ik mijn website getest op toegankelijkheid, getest op mijn server en getest op de server van cyclic.
+
+De lighthouse test gaf een 100 score op toegankelijkheid.
+![image](https://user-images.githubusercontent.com/112857487/220921984-b945d7a8-e1e2-420a-a216-34b33ab81f13.png)
+
