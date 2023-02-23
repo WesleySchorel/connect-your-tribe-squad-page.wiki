@@ -15,12 +15,12 @@ Breakdown schets:
 Tijdens de bouwfase heb ik mijn gegevens opgehaald uit de Rest API van http://whois.fdnd.nl/, vervolgens heb ik alle gegevens uit de API opgehaald uit mijn squad en deze gesorteerd op alfabetische volgorde. Je kan de gegevens per squad sorteren.
 
 Verbind de head met de index.ejs
-```html
+```js
 <%- include('./partials/head') %>
 ```
 
 Verbind de foot met de index.ejs
-```html
+```js
 <%- include('./partials/foot') %>
 ```
 
