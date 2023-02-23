@@ -52,6 +52,28 @@ De avatar van een member wordt opgehaald uit de API. Als de avatar niet laad of 
               <% } %>
 ```
 
+Deze code zorgt ervoor dat de Dialog geopent kan worden. Eerst word de class id-card-trigger geselecteerd, door de eventlistener kan de popup verschijnen. Om de popup te sluiten is er een eventlistner met de class close.
+```js
+const allTriggers = document.querySelectorAll('.id-card-trigger')
+
+allTriggers.forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+        const dataId = trigger.dataset.id
+        const card = document.getElementById(dataId)
+        // card.classList.add('active')
+        card.showModal();
+
+        const close_buttons = document.querySelectorAll(".close");
+        close_buttons.forEach((close) => {
+            close.addEventListener("click", () => {
+                card.close()
+            });
+        })
+
+    })
+})
+```
+
 Haalt de github handle van een member uit de API op. Mocht een member zijn of haar githubhandle niet hebben ingevuld wordt deze vervangen met de tekst: Niet Ingesteld.
 ```js
                   <%= member.name %>
