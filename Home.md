@@ -111,6 +111,8 @@ app.use(express.static('public'))
 ```
 
 ## 🚀 Integreren
+Open de terminal in Visual Studio Code en installeer Node doormiddel van het commando ``npm init``. Voer hierna ``npm install`` uit. Om de pagina te open start je een server op door middel van ``npm start``. Als de server weer gesloten moet worden kan je ``control + c / ^c`` gebruiken.
+
 In de intergratie fase heb ik mijn Squadpage naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten. 
 
 ## ✅ Testen
