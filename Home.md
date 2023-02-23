@@ -4,12 +4,16 @@ Deze week zijn we begonnen met het maken van een interface op een Squadpage met 
 ## 🔍 Analyseren
 Tijdens de analysefase heb ik meerdere workshops gevolgd. De Workshop Squadpage over het ontwerpen van een interface met veel data en Workshop Filteren en Sorteren over het Filteren en Sorteren van data. 
 
+We hadden groepjes gemaakt en gingen ideeën verkennen hoe veel data gesorteerd en wat voor data zou kunnen gesorteerd worden.
+
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
 
-Schetsen:
+Schetsen tijdens het ideeën verkennen:
 
-Breakdown schets:
+Breakdown schets eindontwerp:
+
+Voor mijn Dialog/Pop up interactie heb ik een wireframe geschetst. Je kan mijn wireframe hieronder vinden:
 
 ## 🔧 Bouwen
 Tijdens de bouwfase heb ik mijn gegevens opgehaald uit de Rest API van http://whois.fdnd.nl/, vervolgens heb ik alle gegevens uit de API opgehaald uit mijn squad en deze gesorteerd op alfabetische volgorde. Je kan de gegevens per squad sorteren.
