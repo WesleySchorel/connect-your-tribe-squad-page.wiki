@@ -85,6 +85,31 @@ Haalt de github handle van een member uit de API op. Mocht een member zijn of ha
               <% } %>
 ```
 
+NodeJS zorgt voor de organisatie van Javascript op een server. NodeJs is gebruikt om gegevens uit de WHOis API op te halen.
+```js
+app.get('/', (request, response) => {
+  console.log(request.query.squad)
+
+  let slug = request.query.squad || 'squad-a-2022'
+  let orderBy = request.query.orderBy || 'name'
+  let squadUrl = url + slug + '?orderBy=' + orderBy + '&direction=ASC'
+
+  fetchJson(squadUrl).then((data) => {
+    response.render('index', data)
+  })
+})
+```
+
+Express is het framework dat de routing op mijn website regelt.
+```js
+const app = express()
+
+// Stel in hoe we express gebruiken
+app.set('view engine', 'ejs')
+app.set('views', './views')
+app.use(express.static('public'))
+```
+
 ## 🚀 Integreren
 In de intergratie fase heb ik mijn Squadpage naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten. 
 
