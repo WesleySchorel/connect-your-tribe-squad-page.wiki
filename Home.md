@@ -14,6 +14,29 @@ Breakdown schets:
 ## 🔧 Bouwen
 Tijdens de bouwfase heb ik mijn gegevens opgehaald uit de Rest API van http://whois.fdnd.nl/, vervolgens heb ik alle gegevens uit de API opgehaald uit mijn squad en deze gesorteerd op alfabetische volgorde. Je kan de gegevens per squad sorteren.
 
+Verbind de head met de index.ejs
+```html
+<%- include('./partials/head') %>
+```
+
+Verbind de foot met de index.ejs
+```html
+<%- include('./partials/foot') %>
+```
+
+Animatie voor de dialog
+```css
+@keyframes show {
+  from {
+    transform: translateY(-110%);
+  }
+
+  to {
+    transform: translateY(0%);
+  }
+}
+```
+
 Deze code zorgt er voor dat de "https://github.com/" vast geplakt wordt aan de member.gitHubHandle. Door middel van member.gitHubHandle wordt iemands github handle opgehaald. Deze heb je nodig om te linken dus door deze twee gegevens aan elkaar vast te maken werkt de <a href>.
 ```js
 <a href="<%= "https://github.com/" + member.gitHubHandle %>" target="_blank">
