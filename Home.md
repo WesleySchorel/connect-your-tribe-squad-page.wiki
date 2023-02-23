@@ -24,7 +24,7 @@ Verbind de foot met de index.ejs
 <%- include('./partials/foot') %>
 ```
 
-Animatie voor de dialog
+Animatie voor de dialog. Door middel van keyframes gaat het dialog buiten het beeld omlaag het beeld in.
 ```css
 @keyframes show {
   from {
