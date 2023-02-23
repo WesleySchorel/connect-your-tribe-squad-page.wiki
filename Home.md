@@ -115,6 +115,8 @@ Open de terminal in Visual Studio Code en installeer Node doormiddel van het com
 
 In de intergratie fase heb ik mijn Squadpage naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten. 
 
+De link die cyclic genereerde wasL: [gold-silly-binturong.cyclic.app/](gold-silly-binturong.cyclic.app/)
+
 ## ✅ Testen
 Tijdens de testfase heb ik mijn website getest op toegankelijkheid, getest op mijn server en getest op de server van cyclic.
 
