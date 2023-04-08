@@ -4,9 +4,9 @@ Deze week zijn we begonnen met het maken van een interface op een Squadpage met 
 ## 🔍 Analyseren
 Tijdens de analysefase heb ik meerdere workshops gevolgd. De Workshop Squadpage over het ontwerpen van een interface met veel data en Workshop Filteren en Sorteren over het Filteren en Sorteren van data. 
 
-We hadden groepjes gemaakt en gingen ideeën verkennen hoe veel data gesorteerd en wat voor data zou kunnen gesorteerd worden.
+We hadden groepjes gemaakt en gingen ideeën verkennen hoe veel data gesorteerd en wat voor data zou kunnen gesorteerd worden. 
 
-Later hebben we in teamverband elkaars websites bekeken en besloten met welke website we verder wouden gaan. We hebben uiteindelijk gekozen voor de squadpage die ik gemaakt had.
+In de laatste week moesten we één van de websites uitwerken in het groepje. We hebben hier nogmaals de analyse fase toegepast door te kijken welke websites er zijn gemaakt en onze websites aan elkaar te presenteren. Nadat we in teamverband elkaars websites bekeken hadden hebben wwe besloten met welke website we verder wouden gaan. We hebben uiteindelijk gekozen voor de squadpage die ik gemaakt had. 
 
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
