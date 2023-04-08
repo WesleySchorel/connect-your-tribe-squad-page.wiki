@@ -6,6 +6,8 @@ Tijdens de analysefase heb ik meerdere workshops gevolgd. De Workshop Squadpage 
 
 We hadden groepjes gemaakt en gingen ideeën verkennen hoe veel data gesorteerd en wat voor data zou kunnen gesorteerd worden.
 
+Later hebben we in teamverband elkaars websites bekeken en besloten met welke website we verder wouden gaan. We hebben uiteindelijk gekozen voor de squadpage die ik gemaakt had.
+
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
 
