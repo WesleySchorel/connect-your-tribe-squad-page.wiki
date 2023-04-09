@@ -11,11 +11,11 @@ In de laatste week moesten we één van de websites uitwerken in het groepje. We
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
 
-Schetsen tijdens het ideeën verkennen:
+### Schetsen tijdens het ideeën verkennen:
 
-Breakdown schets eindontwerp:
+### Breakdown schets eindontwerp:
 
-Voor mijn Dialog/Pop up interactie heb ik een wireframe geschetst. Je kan mijn wireframe hieronder vinden:
+### Voor mijn Dialog/Pop up interactie heb ik een wireframe geschetst. Je kan mijn wireframe hieronder vinden:
 
 ## 🔧 Bouwen
 Tijdens de bouwfase heb ik mijn gegevens opgehaald uit de Rest API van http://whois.fdnd.nl/, vervolgens heb ik alle gegevens uit de API opgehaald uit mijn squad en deze gesorteerd op alfabetische volgorde. Je kan de gegevens per squad sorteren.
