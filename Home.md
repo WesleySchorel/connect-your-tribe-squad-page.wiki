@@ -11,7 +11,7 @@ In de laatste week moesten we één van de websites uitwerken in het groepje. We
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
 
-### Schetsen tijdens het ideeën verkennen:
+### Ideeën verkennen website met veel date:
 
 ### Breakdown schets eindontwerp:
 
