@@ -8,6 +8,8 @@ We hadden groepjes gemaakt en gingen ideeën verkennen hoe veel data gesorteerd 
 
 In de laatste week moesten we één van de websites uitwerken in het groepje. We hebben hier nogmaals de analyse fase toegepast door te kijken welke websites er zijn gemaakt en onze websites aan elkaar te presenteren. Nadat we in teamverband elkaars websites bekeken hadden hebben wwe besloten met welke website we verder wouden gaan. We hebben uiteindelijk gekozen voor de squadpage die ik gemaakt had. 
 
+We hebben elkaars inzichten besproken en hebben respectvol samen gewerkt aan elkaars ideeën en elkaars meningen gerespecteerd. 
+
 ## 🎨 Ontwerpen
 Tijdens de ontwerpfase hebben we met onze squad verschillende ideeën geschetst. Iedereen heeft voor zichzelf meerdere schetsen gemaakt, door het maken van meerdere schetsen heb ik veel ideeën opgedaan. Uiteindelijk heb ik een breakdown schets gemaakt.
 
